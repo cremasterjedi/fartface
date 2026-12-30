@@ -1,6 +1,6 @@
 ! Title: New Dark Mode Fixes Rules
 ! 1 hour
-! Version: 1.0017
+! Version: 1.0018
 
 youtube.com,hyperbeam.com,bandcamp.23video.com,erome.com,plaza.one,app.plex.tv,pocketcasts.com,notion.so,discord.com,youtube.googleapis.com,pluto.tv,drive.google.com,mail.google.com,deltekenterprise.com,tiktok.com,copilot.microsoft.com,brooklynvegan.com#$#:root{color-scheme:only light !important;}
 metal-archives.com,di.fm,blu-ray.com,spotify.com,news.google.com,twitter.com,x.com,gizmodo.com,fandom.com,vimeo.com,kotaku.com,stereogum.com,androidpolice.com,xda-developers.com,9to5google.com,androidauthority.com,wikipedia.org,polygon.com,xhamster.com,slate.com,theverge.com,gamespot.com,pinterest.com#$#body{color-scheme:only light !important;}
@@ -215,7 +215,7 @@ nydailynews.com#$#h1[class*="custom-logo"],div[class*="custom-logo"]{filter: inv
 nymag.com#$#path[fill="#000"],path[fill="black"],[aria-label="The Strategist"] path{fill:white !important}
 grubstreet.com,nymag.com,vulture.com,curbed.com#$#.social-section [fill="#000"]:not(.social-section button:hover [fill="#000"]),.social-search [fill="#000"]:not(.social-search button:hover [fill="#000"]){fill: none !important}
 nymag.com#$#.latest-feed-articles .inactive>path:first-child,.latest-feed-articles .inactive>circle,#intelligencer-trigger[aria-selected="false"] circle,#latest-feed-trigger .active circle:first-child,#wwwthecut-trigger .active circle,#vulture-trigger[aria-selected="false"] path:first-child,#strategist-trigger[aria-selected="false"] circle,#grubstreet-trigger[aria-selected="false"] circle{fill:none !important}
-!nymag.com#$#.primary-links path,.svg-header path:not(.svg-header:hover path),#latest-feed-title path,.tab-title path:not(.tab-title:hover path),.title-logo .small path:not(.title-logo .small path[fill="#db2800"]),.title-logo .large path:not(.title-logo .large path[fill="#e83727"]),.logo svg path:not(.logo svg path[fill="#e83727"]),.article-read-more-link path[fill="#000"],.curated-feed.is-on-article-page .article-feed-header path{fill:white !important}
+nymag.com#$#.primary-links path,.svg-header path:not(.svg-header:hover path),#latest-feed-title path,.tab-title path:not(.tab-title:hover path),.title-logo .small path:not(.title-logo .small path[fill="#db2800"]),.title-logo .large path:not(.title-logo .large path[fill="#e83727"]),.logo svg path:not(.logo svg path[fill="#e83727"]),.article-read-more-link path[fill="#000"],.curated-feed.is-on-article-page .article-feed-header path{fill:white !important}
 
 ! New York Magazine Media Player
 
