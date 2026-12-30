@@ -1,6 +1,6 @@
 ! Title: New Dark Mode Fixes Rules
 ! 1 hour
-! Version: 1.0016
+! Version: 1.0017
 
 youtube.com,hyperbeam.com,bandcamp.23video.com,erome.com,plaza.one,app.plex.tv,pocketcasts.com,notion.so,discord.com,youtube.googleapis.com,pluto.tv,drive.google.com,mail.google.com,deltekenterprise.com,tiktok.com,copilot.microsoft.com,brooklynvegan.com#$#:root{color-scheme:only light !important;}
 metal-archives.com,di.fm,blu-ray.com,spotify.com,news.google.com,twitter.com,x.com,gizmodo.com,fandom.com,vimeo.com,kotaku.com,stereogum.com,androidpolice.com,xda-developers.com,9to5google.com,androidauthority.com,wikipedia.org,polygon.com,xhamster.com,slate.com,theverge.com,gamespot.com,pinterest.com#$#body{color-scheme:only light !important;}
@@ -303,8 +303,8 @@ theatlantic.com#$#[class^="Nav_logo"]{fill:white !important}
 
 thecut.com#$#path.svg-whitebox{fill:#0000 !important;}
 thecut.com#$#path[fill="#000"],path[fill="#231F20"],g[fill="#221F20"]{fill:white !important}
-thecut.com#$#.social-section,.services{color-scheme:only light !important}
-thecut.com#$#.social-section .inactive,.services .inactive{background-color:white !important;border-radius: 50% !important}
+thecut.com#$#.social-section,.social{color-scheme:only light !important}
+thecut.com#$#.social-section .inactive,.social .inactive{background-color:white !important;border-radius: 50% !important}
 
 ! The New York Times
 
