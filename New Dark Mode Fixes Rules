@@ -299,9 +299,9 @@ theatlantic.com#$#[class^="Nav_logo"]{fill:white !important}
 ! The Cut
 
 thecut.com#$#path.svg-whitebox{fill:#0000 !important;}
-thecut.com,curbed.com#$#.social{color-scheme:only light !important;}
-thecut.com,curbed.com#$#.follow_circle-bordered.rss>.inactive,.follow_circle-bordered.instagram>.inactive{background-color:white !important;}
-thecut.com,curbed.com#$#.follow_circle-bordered.rss>.inactive,.follow_circle-bordered.instagram>.inactive{border-radius:20px !important;}
+!thecut.com,curbed.com#$#.social{color-scheme:only light !important;}
+!thecut.com,curbed.com#$#.follow_circle-bordered.rss>.inactive,.follow_circle-bordered.instagram>.inactive{background-color:white !important;}
+!thecut.com,curbed.com#$#.follow_circle-bordered.rss>.inactive,.follow_circle-bordered.instagram>.inactive{border-radius:20px !important;}
 
 ! The New York Times
 
