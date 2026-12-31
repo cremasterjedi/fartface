@@ -301,8 +301,8 @@ theatlantic.com#$#[class^="Nav_logo"]{fill:white !important}
 
 ! The Cut
 
-thecut.com#$#path.svg-whitebox{fill:#0000 !important;}
-thecut.com#$#path[fill="#000"],path[fill="#231F20"],g[fill="#221F20"],[aria-label="section logo"] path{fill:white !important}
+thecut.com#$#.svg-whitebox{fill:#0000 !important;}
+thecut.com#$#path[fill="#000"],path[fill="#231F20"],g[fill="#221F20"],[aria-label="section logo"] path:not(.svg-whitebox){fill:white !important}
 thecut.com#$#.social-section,.social{color-scheme:only light !important}
 thecut.com#$#.social-section .inactive,.social .inactive{background-color:white !important;border-radius: 50% !important}
 
